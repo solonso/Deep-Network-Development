@@ -1,6 +1,6 @@
 ## Deep Network Development
 
-This repository collects your work for the **Deep Network Development** course, focused on understanding, implementing, and evaluating deep neural networks in PyTorch. It includes two homeworks, one larger assignment, and the coding part of the final exam.
+This repository contains my implementations for the **Deep Network Development** course. The work focuses on understanding, implementing, and evaluating deep neural networks in PyTorch. It includes two homeworks, one larger assignment, and the coding part of the final exam.
 
 ### **Contents**
 
@@ -170,7 +170,7 @@ Implement a specified multi‑modal neural network architecture in PyTorch under
 - The notebook includes an automated checker (`torch.fx`‑based) that counts operations (`InstanceNorm2d`, `Conv2d`, `ConvTranspose2d`, `AvgPool2d`, `Embedding`, `Linear`, `GRU`, `LSTM`, `reshape`, `cat`) and validates exact counts and output shape.
 
 **Result**
-- Your `CustomModel` passes all checks:
+- My `CustomModel` implementation passes all checks:
   - Correct layer types and counts.
   - Correct tensor shapes through the forward pass.
   - Final output shape `(1, 9, 17, 17)` as required.
@@ -181,9 +181,9 @@ Implement a specified multi‑modal neural network architecture in PyTorch under
 
 - **Core stack**
   - Python 3.x
-  - PyTorch and TorchVision with GPU support (you used CUDA on your local GPU or server where available).
+  - PyTorch and TorchVision with GPU support (CUDA on local GPU or server where available).
 - **Common Python packages**
   - `matplotlib`, `seaborn`, `numpy`, `Pillow`
   - Task‑specific: `icrawler`, `rembg`, `torchmetrics`, `ultralytics`, `nltk`, Kaggle CLI, and possibly `transformers` for pre‑trained captioning.
 
-For each notebook, run all cells from top to bottom after adjusting any absolute file paths (e.g., image directories, Kaggle token location) to match your environment. This portfolio demonstrates your ability to design, implement, train, evaluate, and interpret deep learning models for vision and vision‑language tasks using PyTorch.
+For each notebook, run all cells from top to bottom after adjusting any absolute file paths (e.g., image directories, Kaggle token location) to match your environment.
