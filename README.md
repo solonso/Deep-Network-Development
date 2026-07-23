@@ -34,6 +34,10 @@ Colorize grayscale CIFAR‑10 images and compare a convolutional model to a full
   - Qualitative comparison plots: grayscale input, CNN prediction, FCN prediction, ground truth, with per-image loss.
   - Feature map visualization for CNN and first-layer weight visualization for FCN to interpret learned structure.
 
+  <p align="center">
+    <img src="assets/Image_Colorization_28.png" alt="Colorization Results Comparison" width="80%">
+  </p>
+
 **How to run**
 - Open the notebook and run all cells in order.  
 - Requirements (Python + PyTorch stack):
@@ -88,6 +92,10 @@ Build a full single‑object detection pipeline from scratch on a synthetic data
     - Batch visualization with ground‑truth boxes and class labels.
     - Test predictions overlaying predicted vs ground‑truth boxes with IoU and confidence annotations.
 
+  <p align="center">
+    <img src="assets/Simplified_Object_Detection_47.png" alt="Object Detection Test Predictions" width="80%">
+  </p>
+
 **YOLO fine‑tuning**
 - Data config:
   - `data.yaml` generated under `dataset/` with absolute paths to train/val/test and class names.
@@ -136,6 +144,10 @@ Train an image captioning model with an encoder–decoder architecture and atten
   - Qualitative results:
     - Example images with ground‑truth captions and model‑generated captions.
     - Attention heatmaps showing where the model focuses for each generated word.
+
+    <p align="center">
+      <img src="assets/Image_Captioning_34.png" alt="Attention Heatmaps" width="80%">
+    </p>
 - Comparison with a pre‑trained model:
   - Loads an existing captioning model from Hugging Face (e.g., BLIP or ViT‑GPT2 variant).
   - Generates captions on the same test images and compares:
